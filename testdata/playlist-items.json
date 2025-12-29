@@ -1,0 +1,1249 @@
+{
+  "data": {
+    "attributes": {
+      "accessType": "PUBLIC",
+      "bounded": true,
+      "createdAt": "2021-12-07T12:01:20.358Z",
+      "description": "Essential tracks by the german trad heavy metal outlet SKYCONQUEROR.",
+      "duration": "PT49M23S",
+      "externalLinks": [
+        {
+          "href": "https://listen.tidal.com/playlist/83ce5611-2b84-4c91-9054-5d72a92066e7",
+          "meta": {
+            "type": "TIDAL_SHARING"
+          }
+        },
+        {
+          "href": "https://tidal.com/playlist/83ce5611-2b84-4c91-9054-5d72a92066e7?play=true",
+          "meta": {
+            "type": "TIDAL_AUTOPLAY_ANDROID"
+          }
+        },
+        {
+          "href": "https://tidal.com/playlist/83ce5611-2b84-4c91-9054-5d72a92066e7?play=true",
+          "meta": {
+            "type": "TIDAL_AUTOPLAY_IOS"
+          }
+        },
+        {
+          "href": "https://listen.tidal.com/playlist/83ce5611-2b84-4c91-9054-5d72a92066e7?play=true",
+          "meta": {
+            "type": "TIDAL_AUTOPLAY_WEB"
+          }
+        }
+      ],
+      "lastModifiedAt": "2025-12-12T08:34:45.271Z",
+      "name": "Relics Of The Dark Forge",
+      "numberOfFollowers": 0,
+      "numberOfItems": 12,
+      "playlistType": "USER"
+    },
+    "id": "83ce5611-2b84-4c91-9054-5d72a92066e7",
+    "relationships": {
+      "coverArt": {
+        "links": {
+          "self": "/playlists/83ce5611-2b84-4c91-9054-5d72a92066e7/relationships/coverArt?countryCode=US"
+        }
+      },
+      "items": {
+        "data": [
+          {
+            "id": "31713649",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "059ff5ca-ee85-4e2c-976f-4f190d1f8d4e"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "31713655",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "b4e5167e-6eac-416d-b1cc-ca06f8de0688"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "31713648",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "35923366-4d10-4ad8-96e6-bb3544fdf178"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "274822736",
+            "meta": {
+              "addedAt": "2025-03-20T14:56:06.050056Z",
+              "itemId": "3ee198f0-086a-43a8-83b3-1cdacdcc22b7"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "274822735",
+            "meta": {
+              "addedAt": "2025-03-20T14:56:06.050056Z",
+              "itemId": "ed4dcc3a-7a39-4965-826a-0a32fbaec4a8"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "112128034",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "e2f9a358-55f0-47be-881b-9e17999f5b9c"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "112128035",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "bff19cac-7f1f-4f71-b979-51d6dd693a5c"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "31713651",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "c46d9f94-d147-4aa1-a461-caa45797e4c5"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "31713647",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "07432ffb-3388-444a-a671-6bd21d7aab09"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "112128039",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "4792b5dc-6cc3-4607-94dd-1e5e9f92632c"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "31713653",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "95184f3e-c947-4f09-9964-2ce473d1e74b"
+            },
+            "type": "tracks"
+          },
+          {
+            "id": "112128043",
+            "meta": {
+              "addedAt": "2021-12-07T12:01:26.914153Z",
+              "itemId": "60486aa8-1e44-4b56-a4a4-1106b384bfaf"
+            },
+            "type": "tracks"
+          }
+        ],
+        "links": {
+          "self": "/playlists/83ce5611-2b84-4c91-9054-5d72a92066e7/relationships/items?countryCode=US"
+        }
+      },
+      "ownerProfiles": {
+        "links": {
+          "self": "/playlists/83ce5611-2b84-4c91-9054-5d72a92066e7/relationships/ownerProfiles?countryCode=US"
+        }
+      },
+      "owners": {
+        "links": {
+          "self": "/playlists/83ce5611-2b84-4c91-9054-5d72a92066e7/relationships/owners?countryCode=US"
+        }
+      }
+    },
+    "type": "playlists"
+  },
+  "included": [
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2008 Skyconqueror"
+        },
+        "createdAt": "2019-06-26T02:03:19Z",
+        "duration": "PT3M27S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/112128034",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21969911",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04636077582836151,
+        "spotlighted": false,
+        "title": "Raise the Pentagram",
+        "version": null
+      },
+      "id": "112128034",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/112128034/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/112128034/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/112128034/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/112128034/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/112128034/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/112128034/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/112128034/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/112128034/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/112128034/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/112128034/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/112128034/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2008 Skyconqueror"
+        },
+        "createdAt": "2019-06-26T02:03:19Z",
+        "duration": "PT4M3S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/112128035",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21969912",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04621705412864685,
+        "spotlighted": false,
+        "title": "Nocturnal Spirit World",
+        "version": null
+      },
+      "id": "112128035",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/112128035/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/112128035/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/112128035/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/112128035/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/112128035/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/112128035/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/112128035/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/112128035/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/112128035/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/112128035/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/112128035/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2008 Skyconqueror"
+        },
+        "createdAt": "2019-06-26T02:03:19Z",
+        "duration": "PT3M28S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/112128039",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21969916",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.046361472457647324,
+        "spotlighted": false,
+        "title": "The Wild Hunt",
+        "version": null
+      },
+      "id": "112128039",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/112128039/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/112128039/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/112128039/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/112128039/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/112128039/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/112128039/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/112128039/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/112128039/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/112128039/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/112128039/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/112128039/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2008 Skyconqueror"
+        },
+        "createdAt": "2019-06-26T02:03:19Z",
+        "duration": "PT4M45S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/112128043",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21969920",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04636077582836151,
+        "spotlighted": false,
+        "title": "Curse of the Stormghost",
+        "version": null
+      },
+      "id": "112128043",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/112128043/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/112128043/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/112128043/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/112128043/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/112128043/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/112128043/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/112128043/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/112128043/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/112128043/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/112128043/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/112128043/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2023 Skyconqueror"
+        },
+        "createdAt": "2023-02-02T21:01:16Z",
+        "duration": "PT4M21S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/274822735",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USCGH2332112",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.0674026757478714,
+        "spotlighted": false,
+        "title": "Death's Call",
+        "version": null
+      },
+      "id": "274822735",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/274822735/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/274822735/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/274822735/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/274822735/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/274822735/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/274822735/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/274822735/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/274822735/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/274822735/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/274822735/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/274822735/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2023 Skyconqueror"
+        },
+        "createdAt": "2023-02-02T21:01:16Z",
+        "duration": "PT4M36S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/274822736",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USL4Q2203689",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.0674026757478714,
+        "spotlighted": false,
+        "title": "The Black Raven",
+        "version": null
+      },
+      "id": "274822736",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/274822736/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/274822736/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/274822736/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/274822736/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/274822736/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/274822736/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/274822736/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/274822736/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/274822736/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/274822736/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/274822736/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT4M49S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713647",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468562",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.0674026757478714,
+        "spotlighted": false,
+        "title": "Demon",
+        "version": null
+      },
+      "id": "31713647",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713647/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713647/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713647/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713647/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713647/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713647/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713647/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713647/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713647/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713647/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713647/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT5M19S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713648",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468563",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04635532945394516,
+        "spotlighted": false,
+        "title": "The Sanctuary of '83",
+        "version": null
+      },
+      "id": "31713648",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713648/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713648/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713648/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713648/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713648/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713648/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713648/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713648/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713648/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713648/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713648/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT4M14S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713649",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468564",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.08243411034345627,
+        "spotlighted": false,
+        "title": "Horsemen of the Grail",
+        "version": null
+      },
+      "id": "31713649",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713649/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713649/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713649/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713649/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713649/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713649/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713649/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713649/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713649/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713649/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713649/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT3M42S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713651",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468566",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04636077582836151,
+        "spotlighted": false,
+        "title": "Under the Pentagram",
+        "version": null
+      },
+      "id": "31713651",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713651/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713651/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713651/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713651/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713651/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713651/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713651/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713651/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713651/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713651/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713651/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT3M6S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713653",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468568",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.0674026757478714,
+        "spotlighted": false,
+        "title": "Bells of Fate",
+        "version": null
+      },
+      "id": "31713653",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713653/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713653/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713653/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713653/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713653/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713653/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713653/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713653/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713653/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713653/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713653/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    },
+    {
+      "attributes": {
+        "accessType": "PUBLIC",
+        "availability": [
+          "STREAM",
+          "DJ"
+        ],
+        "copyright": {
+          "text": "2014 Skyconqueror"
+        },
+        "createdAt": "2014-06-24T10:43:09Z",
+        "duration": "PT3M33S",
+        "explicit": false,
+        "externalLinks": [
+          {
+            "href": "https://tidal.com/browse/track/31713655",
+            "meta": {
+              "type": "TIDAL_SHARING"
+            }
+          }
+        ],
+        "isrc": "USHM21468570",
+        "mediaTags": [
+          "LOSSLESS"
+        ],
+        "popularity": 0.04635532945394516,
+        "spotlighted": false,
+        "title": "Running High",
+        "version": null
+      },
+      "id": "31713655",
+      "relationships": {
+        "albums": {
+          "links": {
+            "self": "/tracks/31713655/relationships/albums?countryCode=US"
+          }
+        },
+        "artists": {
+          "links": {
+            "self": "/tracks/31713655/relationships/artists?countryCode=US"
+          }
+        },
+        "genres": {
+          "links": {
+            "self": "/tracks/31713655/relationships/genres?countryCode=US"
+          }
+        },
+        "lyrics": {
+          "links": {
+            "self": "/tracks/31713655/relationships/lyrics?countryCode=US"
+          }
+        },
+        "owners": {
+          "links": {
+            "self": "/tracks/31713655/relationships/owners?countryCode=US"
+          }
+        },
+        "providers": {
+          "links": {
+            "self": "/tracks/31713655/relationships/providers?countryCode=US"
+          }
+        },
+        "radio": {
+          "links": {
+            "self": "/tracks/31713655/relationships/radio?countryCode=US"
+          }
+        },
+        "shares": {
+          "links": {
+            "self": "/tracks/31713655/relationships/shares?countryCode=US"
+          }
+        },
+        "similarTracks": {
+          "links": {
+            "self": "/tracks/31713655/relationships/similarTracks?countryCode=US"
+          }
+        },
+        "sourceFile": {
+          "links": {
+            "self": "/tracks/31713655/relationships/sourceFile?countryCode=US"
+          }
+        },
+        "trackStatistics": {
+          "links": {
+            "self": "/tracks/31713655/relationships/trackStatistics?countryCode=US"
+          }
+        }
+      },
+      "type": "tracks"
+    }
+  ],
+  "links": {
+    "self": "/playlists/83ce5611-2b84-4c91-9054-5d72a92066e7?include=items&countryCode=US"
+  }
+}
