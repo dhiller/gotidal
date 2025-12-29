@@ -17,8 +17,8 @@ import (
 )
 
 const (
-	contentType = "application/vnd.tidal.v1+json"
-	environment = "https://openapi.tidal.com"
+	contentType = "application/vnd.api+json"
+	environment = "https://openapi.tidal.com/v2"
 	oauthURI    = "https://auth.tidal.com/v1/oauth2/token"
 )
 
